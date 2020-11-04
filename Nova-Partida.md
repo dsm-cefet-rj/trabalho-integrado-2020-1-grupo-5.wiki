@@ -6,13 +6,13 @@
 | Árbitro       | arbitro_partida  |
 | Local     | local_partida |
 | Time A          | time_A |
-|   | placar_A |
+|   | gols_time_A |
 | Time B     | time_B |
-|        | placar_B |
+|        | gols_time_B |
 |   Jogador  | jogador_A |
-|    Gols    | gols_A |
-|    Jogador | gols_B |
-|    Gols    | gols_B |
+|    Gols    | gols__jogador_A |
+|    Jogador | jogador_B |
+|    Gols    | gols_jogador_B |
 |    +    | adiciona_jogador_A |
 |    +    | adiciona_jogador_B |
 |  Salvar   | salva_partida |
