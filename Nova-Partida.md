@@ -2,6 +2,7 @@
 
 | Nome na tela          | id            |
 | ------------- | ------------- |
+| Voltar     | voltar_partidas  |
 | Data      | data_partida  |
 | Árbitro       | arbitro_partida  |
 | Local     | local_partida |
