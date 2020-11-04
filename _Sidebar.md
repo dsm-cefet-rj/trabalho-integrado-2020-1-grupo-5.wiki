@@ -1,5 +1,5 @@
 **Wiki**
-* [Home](https://github.com/llcruz1/futadm/wiki)
+* [Home](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki)
 
 **Protótipo**
 * [Partidas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Partidas)
