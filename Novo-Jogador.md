@@ -2,7 +2,8 @@
 
 | Nome na tela  | id            |
 | ------------- | ------------- |
-| Voltar | nome_jogador |
+| Voltar | voltar_jogador |
+| Nome | nome_jogador |
 | Data de nascimento | data_nascimento_jogador |
 | Salvar | salva_jogador  |
 | Cancelar  | cancela_jogador  |
