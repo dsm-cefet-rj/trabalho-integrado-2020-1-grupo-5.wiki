@@ -15,3 +15,5 @@
 |    Gols    | gols_B |
 |    +    | adiciona_jogador_A |
 |    +    | adiciona_jogador_B |
+|  Salvar   | salva_partida |
+|  Cancelar   | cancela_partida |
