@@ -9,9 +9,9 @@
 |   | placar_A |
 | Time B     | time_B |
 |        | placar_B |
-|   Jogador A     | jogador_A |
+|   Jogador  | jogador_A |
 |    Gols    | gols_A |
-|    Jogador B   | gols_B |
+|    Jogador | gols_B |
 |    Gols    | gols_B |
 |    +    | adiciona_jogador_A |
 |    +    | adiciona_jogador_B |
