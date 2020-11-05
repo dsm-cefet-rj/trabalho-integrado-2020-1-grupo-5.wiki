@@ -15,6 +15,30 @@ Os principais stakeholders serão, os torcedores da cada time, empresas ligadas 
 
 3.Escrever o business case (simplificado):
 
+Aplicacao Macaé Society
+Nos proximos meses o Macaé Society planeja melhorar a gestao de seu grupo de futebol que
+atualmente é feita pela administracao do clube offline e trazer acesso a varias informacaoes
+sobre o clube para seus torcedores
+
+Escopo do projeto
+Esse projeto visa o desenvolvimento de um sistema online que permitirá que todos os participantes 
+do clube visualizem informacoes relativas a dados das partidas e estatisticas dos jogadores
+
+Equipe do projeto
+Grupo 5 de Programacao de software para web
+Grupo 5 de gerencia de projetos
+Grupo 5 de testes de software
+
+Custo do projeto: apenas hospedagem do aplicativo e conta de luz poisos proprios membros irão desenvolver e o material de trabalho será o próprio pc de cada membro. 
+
+Tempo estimado
+2 meses
+
+Beneficios
+Employees- Melhoria na gestao do clube
+Owner-Melhoria no acesso de informacoes e gerencia trazendo novos membros
+Customers-Acesso a diversas informacoes 
+
 4.Cronograma de Marcos:
 
 
