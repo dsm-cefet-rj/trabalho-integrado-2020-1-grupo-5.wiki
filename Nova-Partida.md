@@ -11,7 +11,7 @@
 | Time B     | time_B |
 |        | gols_time_B |
 |   Jogador  | jogador_A |
-|    Gols    | gols__jogador_A |
+|    Gols    | gols_jogador_A |
 |    Jogador | jogador_B |
 |    Gols    | gols_jogador_B |
 |    +    | adiciona_jogador_A |
