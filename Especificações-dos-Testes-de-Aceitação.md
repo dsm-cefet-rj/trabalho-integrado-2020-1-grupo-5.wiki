@@ -72,7 +72,7 @@
 * Quando o usuário digita o nome de um jogador que está cadastrado
 * Então a tabela retornará apenas o registro do jogador pesquisado.
 
-### **Cenário: Usuário digita o nome de um jogador que não está cadastrado**
+#### **Cenário: Usuário digita o nome de um jogador que não está cadastrado**
 * Dado que o usuário está na “Tela 2 - Ranking”
 * Quando o usuário digita o nome de um jogador que não está cadastrado
 * Então a tabela não retornará registros.
@@ -124,7 +124,7 @@
 * Quando o usuário clica em “Salvar”
 * Então o jogador será salvo no banco de dados e o usuário será redirecionado para “Tela 3.1 - Jogadores”.
 
-### **Cenário: Usuário preenche ou não o formulário e clica em Cancelar**
+#### **Cenário: Usuário preenche ou não o formulário e clica em Cancelar**
 * Dado que o usuário está na “Tela 3.1.1 - Novo Jogador” e preencheu ou não o formulário
 * Quando o usuário clica em “Cancelar”
 * Então o banco de dados ficará inalterado e o usuário será redirecionado para “Tela 3.1 - Jogadores”.
