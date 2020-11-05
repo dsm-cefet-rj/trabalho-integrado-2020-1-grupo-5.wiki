@@ -9,7 +9,7 @@ Historia 3: Eu, como torcedor fanático pelo meu time, gostaria de ponturar cada
 
 Historia 4:Eu como jornalista, gostaria de ter uma forma mais eficiente de poder anotar os dados dos jogos de uma forma fácil e intuítiva que sou responsável por fazer o jornalismo, sem ter a necessidade de anotar tudo no papel ou ter que digitar cada passo a passo no computador, é complicado acabar lembrando de todos os jogares de cada time.
 
-2.Definir os principais stakeholders: 
+2. Definir os principais stakeholders: 
 
   Os principais stakeholders serão, os torcedores da cada time, empresas ligadas a jornalismo para cobrirem o evento e divulgarmos as mesmas no app, os próprios times visando a maior representatividade dos mesmos no aplicativo.
 
