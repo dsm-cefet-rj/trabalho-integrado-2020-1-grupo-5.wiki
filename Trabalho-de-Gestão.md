@@ -9,7 +9,7 @@ Historia 3: Eu, como torcedor fanático pelo meu time, gostaria de ponturar cada
 
 Historia 4:Eu como jornalista, gostaria de ter uma forma mais eficiente de poder anotar os dados dos jogos de uma forma fácil e intuítiva que sou responsável por fazer o jornalismo, sem ter a necessidade de anotar tudo no papel ou ter que digitar cada passo a passo no computador, é complicado acabar lembrando de todos os jogares de cada time.
 
-2. Definir os principais stakeholders: 
+2.Definir os principais stakeholders: 
 
 3.Escrever o business case (simplificado):
 
@@ -18,7 +18,7 @@ Historia 4:Eu como jornalista, gostaria de ter uma forma mais eficiente de poder
 
 5.Critérios de Aceitação e Término do Projeto:
 
-Os critérios de aceitação seriam a funcionalidade do app com suas principais atividades operando de forma limpa, assim, podendo registrar os times, jogadores de cada time, busca da partida nas datas especificadas, modificação dos dados da partida. A falha no processamento não deve exceder 2%, o armazenamento de informações dos jogos deve funcionar a todo caso juntamente ao banco de dados inserido no mesmo. Já o critério de termino do projeto, este só sera garantido quando houver a satisfação com os critérios de sucesso do projeto, a verificação e a documentação das entregas, a formalização da aceitação das entregas, o arquivamento de toda a documentação coletada.
+  Os critérios de aceitação seriam a funcionalidade do app com suas principais atividades operando de forma limpa, assim, podendo registrar os times, jogadores de cada time, busca da partida nas datas especificadas, modificação dos dados da partida. A falha no processamento não deve exceder 2%, o armazenamento de informações dos jogos deve funcionar a todo caso juntamente ao banco de dados inserido no mesmo. Já o critério de termino do projeto, este só sera garantido quando houver a satisfação com os critérios de sucesso do projeto, a verificação e a documentação das entregas, a formalização da aceitação das entregas, o arquivamento de toda a documentação coletada.
 
 6.Risco Geral do Projeto:
 
@@ -28,4 +28,4 @@ Os critérios de aceitação seriam a funcionalidade do app com suas principais 
 
 7.Recursos Disponíveis: 
 
-Os recursos disponíveis para este projeto de inicio só haveria de ser bancada a hospedagem do app a qual seria financiada pelos proprios membros desenvolvedores como investimento inicial, de resto os próprios membros do grupo seriam os desenvolvedores e utilizariam seus próprios computadores como material de trabalho para a realização das tarefas.
+  Os recursos disponíveis para este projeto de inicio só haveria de ser bancada a hospedagem do app a qual seria financiada pelos proprios membros desenvolvedores como investimento inicial, de resto os próprios membros do grupo seriam os desenvolvedores e utilizariam seus próprios computadores como material de trabalho para a realização das tarefas.
