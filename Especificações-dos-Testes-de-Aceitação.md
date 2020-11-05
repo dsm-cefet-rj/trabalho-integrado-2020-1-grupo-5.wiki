@@ -3,12 +3,12 @@
 #### **Cenário: Usuário busca uma partida em uma data que há partidas**
 * Dado que o usuário está na "Tela 1 - Partidas" e busca uma partida em uma data que há partidas
 * Quando o usuário selecionar o botão “📆“ 
-* Então as partidas na data especificada são mostradas.
+* Então a "Tela 1 - Partidas" será exibida apenas com as partidas da data especificada
 
 #### **Cenário: Usuário busca uma partida em uma data que não há partidas**
 * Dado que o usuário está na "Tela 1 - Partidas" e busca uma partida em uma data que não há partidas
 * Quando o usuário selecionar o botão “📆“ 
-* Então não haverá partidas para serem mostradas.
+* Então a "Tela 1 - Partidas" será exibida sem nenhuma partida.
 
 #### **Cenário: Usuário clica para visualizar uma partida**
 * Dado que o usuário está na "Tela 1 - Partidas"
@@ -25,11 +25,6 @@
 * Quando o usuário clica para excluir uma partida
 * Então a partida será excluída.
 
-#### **Cenário: Usuário clica para modificar dados da partida**
-* Dado que o usuário está na "Tela 1 - Partidas"
-* Quando o usuário clica para modificar dados da partida
-* Então será redirecionado a “Tela 1.1 - Nova Partida” com os dados da partida especificada já preenchidos.
-
 ## [**Tela 1.1 - Nova Partida**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Nova-Partida)
 
 #### **Cenário: Usuário acessa a tela de Nova Partida**
@@ -42,7 +37,7 @@
 * Quando o usuário clica em nos menus dropdowns
 * Então aparecerá apenas os dados correspondentes disponíveis no banco de dados.
 
-#### **Cenário: Usuário clica para adicionar mais um jogador que participou da partida**
+#### **Cenário: Usuário clica para adicionar um jogador que participou da partida**
 
 * Dado que o usuário está na “Tela 1.1 - Nova Partida”
 * Quando o usuário clica em “➕”
@@ -80,7 +75,7 @@
 ### **Cenário: Usuário digita o nome de um jogador que não está cadastrado**
 * Dado que o usuário está na “Tela 2 - Ranking”
 * Quando o usuário digita o nome de um jogador que não está cadastrado
-* Então a tabela não retornará nenhum registro.
+* Então a tabela não retornará registros.
 
 ## [**Tela 3 - Cadastros**](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Cadastros)
 
@@ -92,7 +87,7 @@
 #### **Cenário: Usuário tenta acessar a Tela 3.1 - Jogadores**
 * Dado que o usuário está na “Tela 3 - Cadastros”
 * Quando o usuário clica em “Jogadores”
-* Então será redirecionado para Tela 3.1 - Jogadores.
+* Então será redirecionado para "Tela 3.1 - Jogadores".
 
 #### **Cenário: Usuário tenta acessar a Tela 3.2 - Times**
 
@@ -110,7 +105,7 @@
 #### **Cenário: Usuário clica para excluir um jogador**
 * Dado que o usuário está na “Tela 3.1 - Jogadores”
 * Quando o usuário clicar para excluir um jogador
-* Então o jogador será excluído.
+* Então o jogador será excluído do banco de dados.
 
 #### **Cenário: Usuário clica para adicionar um jogador**
 * Dado que o usuário está na “Tela 3.1 - Jogadores”
@@ -130,9 +125,9 @@
 * Então o jogador será salvo no banco de dados e o usuário será redirecionado para “Tela 3.1 - Jogadores”.
 
 ### **Cenário: Usuário preenche ou não o formulário e clica em Cancelar**
-* Dado que o usuário está na “Tela 3.1 - Novo Jogador” e preencheu ou não o formulário
+* Dado que o usuário está na “Tela 3.1.1 - Novo Jogador” e preencheu ou não o formulário
 * Quando o usuário clica em “Cancelar”
-* Então o jogador será salvo no banco de dados e o usuário será redirecionado para “Tela 3.1 - Jogadores”.
+* Então o banco de dados ficará inalterado e o usuário será redirecionado para “Tela 3.1 - Jogadores”.
 
 #### **Cenário: Usuário clica em “Voltar” para retornar para a “Tela 3.1 - Jogadores”**
 * Dado que o usuário está na “Tela 3.1.1 - Novo Jogador”
@@ -149,7 +144,7 @@
 #### **Cenário: Usuário clica para excluir um time**
 * Dado que o usuário está na “Tela 3.2 - Times”
 * Quando o usuário clicar para excluir um time
-* Então o time será excluído.
+* Então o time será excluído do banco de dados.
 
 #### **Cenário: Usuário clica para adicionar um time**
 * Dado que o usuário está na “Tela 3.2 - Times”
@@ -174,9 +169,9 @@
 * Então o jogador será salvo no banco de dados e o usuário será redirecionado para “Tela 3.2 - Times”.
 
 #### **Cenário: Usuário preenche ou não o formulário e clica em Cancelar**
-* Dado que o usuário está na “Tela 3.2.1 - Novo Time” e preencheu ou não o formulário
+* Dado que o usuário está na “Tela 3.2.1 - Novo Time”, tendo preenchido ou não o formulário
 * Quando o usuário clica em “Cancelar”
-* Então o jogador será salvo no banco de dados e o usuário será redirecionado para “Tela 3.2 - Times”.
+* Então o banco de dados ficará inalterado e o usuário será redirecionado para “Tela 3.2 - Times”.
 
 #### **Cenário: Usuário clica em “Voltar” para retornar para a “Tela 3.2 - Times”**
 * Dado que o usuário está na “Tela 3.2.1 - Novo Time”
