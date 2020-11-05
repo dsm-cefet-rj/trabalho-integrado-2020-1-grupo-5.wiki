@@ -11,6 +11,8 @@ Historia 4:Eu como jornalista, gostaria de ter uma forma mais eficiente de poder
 
 2.Definir os principais stakeholders: 
 
+Os principais stakeholders serão, os torcedores da cada time, empresas ligadas a jornalismo para cobrirem o evento e divulgarmos as mesmas no app, os próprios times visando a maior representatividade dos mesmos no aplicativo.
+
 3.Escrever o business case (simplificado):
 
 4.Cronograma de Marcos:
