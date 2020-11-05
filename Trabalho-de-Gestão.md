@@ -43,6 +43,8 @@ Customers-Acesso a diversas informacoes
 4. Cronograma de Marcos:
 
 
+![](https://cdn.discordapp.com/attachments/454348266566320129/773953708471615488/IMG-20201105-WA0049.jpg)
+
 5. Critérios de Aceitação e Término do Projeto:
 
   Os critérios de aceitação seriam a funcionalidade do app com suas principais atividades operando de forma limpa, assim, podendo registrar os times, jogadores de cada time, busca da partida nas datas especificadas, modificação dos dados da partida. A falha no processamento não deve exceder 2%, o armazenamento de informações dos jogos deve funcionar a todo caso juntamente ao banco de dados inserido no mesmo. Já o critério de termino do projeto, este só sera garantido quando houver a satisfação com os critérios de sucesso do projeto, a verificação e a documentação das entregas, a formalização da aceitação das entregas, o arquivamento de toda a documentação coletada.
