@@ -13,7 +13,7 @@ Historia 4:Eu como jornalista, gostaria de ter uma forma mais eficiente de poder
 
   Os principais stakeholders serão, os torcedores da cada time, empresas ligadas a jornalismo para cobrirem o evento e divulgarmos as mesmas no app, os próprios times visando a maior representatividade dos mesmos no aplicativo.
 
-3.Escrever o business case (simplificado):
+3. Escrever o business case (simplificado):
 
 Aplicacao Macaé Society
   Nos proximos meses o Macaé Society planeja melhorar a gestao de seu grupo de futebol que
@@ -40,10 +40,10 @@ Employees- Melhoria na gestao do clube
 Owner-Melhoria no acesso de informacoes e gerencia trazendo novos membros
 Customers-Acesso a diversas informacoes 
 
-4.Cronograma de Marcos:
+4. Cronograma de Marcos:
 
 
-5.Critérios de Aceitação e Término do Projeto:
+5. Critérios de Aceitação e Término do Projeto:
 
   Os critérios de aceitação seriam a funcionalidade do app com suas principais atividades operando de forma limpa, assim, podendo registrar os times, jogadores de cada time, busca da partida nas datas especificadas, modificação dos dados da partida. A falha no processamento não deve exceder 2%, o armazenamento de informações dos jogos deve funcionar a todo caso juntamente ao banco de dados inserido no mesmo. Já o critério de termino do projeto, este só sera garantido quando houver a satisfação com os critérios de sucesso do projeto, a verificação e a documentação das entregas, a formalização da aceitação das entregas, o arquivamento de toda a documentação coletada.
 
