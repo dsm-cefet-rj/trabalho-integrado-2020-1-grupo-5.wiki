@@ -2,6 +2,7 @@
 * [Home](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki)
 
 **Protótipo**
+* [Matriz CRUD](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Matriz-CRUD)
 * [Partidas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Partidas)
   * [Nova Partida](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Nova-Partida)
   * [Visualizar Partida](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Visualizar-Partida)
