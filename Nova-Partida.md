@@ -1,20 +1,20 @@
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/prototipo_futadm/NovaPartida.png)
 
-| Nome na tela          | id            |
-| ------------- | ------------- |
-| Voltar     | voltar_partidas  |
-| Data      | data_partida  |
-| Árbitro       | arbitro_partida  |
-| Local     | local_partida |
-| Time A          | time_A |
-|   | gols_time_A |
-| Time B     | time_B |
-|        | gols_time_B |
-|   Jogador  | jogador_A |
-|    Gols    | gols_jogador_A |
-|    Jogador | jogador_B |
-|    Gols    | gols_jogador_B |
-|    +    | adiciona_jogador_A |
-|    +    | adiciona_jogador_B |
-|  Salvar   | salva_partida |
+| Nome na tela          | id    |Faixa de valores|
+| ------------- | ------------- |----------------|
+| Voltar        |voltar_partidas|
+| Data          |data_partida   |
+| Árbitro       |arbitro_partida|String [50]
+| Local         |local_partida  |String [50]
+| Time A        |time_A         |String[50]
+|               |gols_time_A    |int: 0-50
+| Time B        |time_B         |String[50]
+|               |gols_time_B    |int: 0-50
+|   Jogador     |jogador_A      |String[50]
+|    Gols       |gols_jogador_A |int: 0-50
+|    Jogador    |jogador_B      |String[50]
+|    Gols       |gols_jogador_B |int: 0-50
+|    +       |adiciona_jogador_A|
+|    +       |adiciona_jogador_B|
+|  Salvar       | salva_partida |
 |  Cancelar   | cancela_partida |
