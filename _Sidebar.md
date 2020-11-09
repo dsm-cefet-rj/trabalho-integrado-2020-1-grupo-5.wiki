@@ -12,5 +12,6 @@
     * [Novo Jogador](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Novo-Jogador)
   * [Times](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Times)
     * [Novo Time](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Novo-Time)
+* [Matriz Perfil x Funcionalidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Matriz-Perfil-x-Funcionalidade)
 
 [Especificações dos Testes de Aceitação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
