@@ -1,4 +1,4 @@
-|Funcionalidade / Perfil de Acesso               | ADM           | Usuário comum |
+|Funcionalidade / Perfil de Acesso               | ADM           | Visitante |
 | ------------- | ------------- | ------------- |
 |Pesquisar Partida por data| X  | X             |      
 |Listar Partidas| X             | X             |      
