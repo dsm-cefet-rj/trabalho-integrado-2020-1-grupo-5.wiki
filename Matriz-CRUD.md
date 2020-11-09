@@ -6,7 +6,7 @@
 |Visualizar Partida| R          |R              |R     |
 |Editar Partida   | U           |R              |R     |
 |Excluir Partida   | D          |               |      |
-|Pesquisar jogador no ranking|  |R              |      |
+|Pesquisar Jogador no Ranking|  |R              |      |
 |Novo Jogador   |               |C              |      |
 |Listar Jogadores |             |R              |      |
 |Editar Jogador |               |U              |      |
