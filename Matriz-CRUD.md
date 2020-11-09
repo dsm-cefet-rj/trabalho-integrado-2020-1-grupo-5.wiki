@@ -2,9 +2,9 @@
 | ------------- | ------------- | ------------- | ---- |
 |Pesquisar Partida por data| R  |               |      |
 |Listar Partidas| R             |               |      |
-|Nova Partida   | C             |               |      |
-|Visualizar Partida| R          |               |      |
-|Editar Partida   | U           |               |      |
+|Nova Partida   | C             |R              |R     |
+|Visualizar Partida| R          |R              |R     |
+|Editar Partida   | U           |R              |R     |
 |Excluir Partida   | D          |               |      |
 |Pesquisar jogador no ranking|  |R              |      |
 |Novo Jogador   |               |C              |      |
