@@ -7,13 +7,13 @@
 | Árbitro       |arbitro_partida|String [50]
 | Local         |local_partida  |String [50]
 | Time A        |time_A         |String[50]
-|               |gols_time_A    |Numeric: 0-50
+|               |gols_time_A    |Numeric: 0-99
 | Time B        |time_B         |String[50]
-|               |gols_time_B    |Numeric: 0-50
+|               |gols_time_B    |Numeric: 0-99
 |   Jogador     |jogador_A      |String[50]
-|    Gols       |gols_jogador_A |Numeric: 0-50
+|    Gols       |gols_jogador_A |Numeric: 0-99
 |    Jogador    |jogador_B      |String[50]
-|    Gols       |gols_jogador_B |Numeric: 0-50
+|    Gols       |gols_jogador_B |Numeric: 0-99
 |    +       |adiciona_jogador_A|
 |    +       |adiciona_jogador_B|
 |  Salvar       | salva_partida |
