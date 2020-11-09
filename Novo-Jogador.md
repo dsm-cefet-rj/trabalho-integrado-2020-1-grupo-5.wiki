@@ -1,9 +1,9 @@
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/prototipo_futadm/NovoJogador.png)
 
-| Nome na tela  | id            |
-| ------------- | ------------- |
-| Voltar | voltar_jogador |
-| Nome | nome_jogador |
-| Data de nascimento | data_nascimento_jogador |
+| Nome na tela  | id            |Faixa de valores|
+| ------------- | ------------- |----------------|
+| Voltar        | voltar_jogador|
+| Nome          | nome_jogador  |String[50]
+| Data de nascimento | data_nascimento_jogador|01/01/1900 - data atual
 | Salvar | salva_jogador  |
 | Cancelar  | cancela_jogador  |
