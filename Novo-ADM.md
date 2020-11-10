@@ -8,4 +8,3 @@
 | Senha | senha_adm  | String[50]
 | Salvar  | salva_time  |
 | Cancelar  | cancela_time  |
-| Sair  | sair_logout |
