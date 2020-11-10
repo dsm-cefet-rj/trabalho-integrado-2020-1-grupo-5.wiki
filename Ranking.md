@@ -5,5 +5,7 @@
 
 | Nome na tela  | id            |Faixa de valores|
 | ------------- | ------------- |----------------|
+| lucas_user    | usuario_perfil|
+| Sair          | visitante_sair|
 |nome do jogador|procura_jogador|String[50]
 |               |tabela_ranking |
