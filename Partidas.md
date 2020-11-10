@@ -8,6 +8,7 @@
 
 | Nome na tela  | id            |Faixa de valores|
 | ------------- | ------------- | ---------------|
+| lucas_user    | usuario_perfil|
 | Partidas      | tab_partidas  |
 | Ranking       | tab_ranking   |
 | Cadastros     | tab_cadastros |
