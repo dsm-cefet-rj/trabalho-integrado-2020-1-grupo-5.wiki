@@ -1,15 +1,12 @@
 |Funcionalidade / Perfil de Acesso               | ADM           | Visitante |
 | ------------- | ------------- | ------------- |
-|**Partidas**   |
 |Pesquisar Partida por data| X  | X             |      
 |Listar Partidas| X             | X             |      
 |Nova Partida   | X             |               |
 |Visualizar Partida| X          |X              |
 |Editar Partida   | X           |               |
 |Excluir Partida   | X          |               | 
-|**Ranking**     |
-|Pesquisar Jogador no Ranking|X  |X              |
-|**Cadastros**     
+|Pesquisar Jogador no Ranking|X  |X              |   
 |Novo Jogador   |X               |              |     
 |Listar Jogadores |X             |              |      
 |Editar Jogador |X               |              |      
