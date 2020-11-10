@@ -14,7 +14,7 @@
     * [Novo Time](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Novo-Time)
   * [ADMs](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/ADMs)
     * [Novo ADM](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Novo-ADM)
-* [Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/prototipo_futadm/Perfil%20de%20Acesso:%20ADM/Perfil.png)
+* [Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Perfil)
 * [Matriz Perfil x Funcionalidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Matriz-Perfil-x-Funcionalidade)
 
 [Especificações dos Testes de Aceitação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
