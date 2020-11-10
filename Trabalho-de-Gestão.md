@@ -43,7 +43,7 @@ Customers-Acesso a diversas informacoes
 4. Cronograma de Marcos:
 
 
-![](https://cdn.discordapp.com/attachments/454348266566320129/773953708471615488/IMG-20201105-WA0049.jpg)
+https://cdn.discordapp.com/attachments/454348266566320129/775753252095655956/unknown.png
 
 5. Critérios de Aceitação e Término do Projeto:
 
