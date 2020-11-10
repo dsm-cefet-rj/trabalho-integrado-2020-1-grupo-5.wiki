@@ -5,3 +5,5 @@
 | ------------- | ------------- |
 | Jogadores | jogador_cadastros  |
 | Times     | times_cadastros  |
+| ADMs     | adm_cadastros  |
+
