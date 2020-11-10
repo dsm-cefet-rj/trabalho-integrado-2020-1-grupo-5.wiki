@@ -1,5 +1,5 @@
-|               | Partida       | Jogador       | Time |
-| ------------- | ------------- | ------------- | ---- |
+|               | Partida       | Jogador       | Time |ADM|
+| ------------- | ------------- | ------------- | ---- |---|
 |Pesquisar Partida por data| R  |               |      |
 |Listar Partidas| R             |               |      |
 |Nova Partida   | C             |R              |R     |
@@ -15,3 +15,7 @@
 |Listar Times   |               |               |R     |
 |Editar Time    |               |               |U     |
 |Excluir Time   |               |               |D     |
+|Novo ADM       |               |               |      |C |
+|Listar ADMs    |               |               |      |R |
+|Editar Perfil  |               |               |      |U |
+|Excluir ADM    |               |               |      |D |
