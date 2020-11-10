@@ -9,7 +9,7 @@
 | Árbitro       |arbitro_partida|String [50]
 | Local         |local_partida  |String [50]
 | Time A        |time_A         |String[50]
-| [Gols do time ]              |gols_time_A    |Numeric: 0-99
+| [Gols do time A]              |gols_time_A    |Numeric: 0-99
 | Time B        |time_B         |String[50]
 | [Gols do Time B]           |gols_time_B    |Numeric: 0-99
 |   Jogador     |jogador_A      |String[50]
