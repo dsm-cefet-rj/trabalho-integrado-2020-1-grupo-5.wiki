@@ -208,7 +208,7 @@
 #### **Cenário: Usuário tenta adicionar ou modificar imagem que será usada como ícone do time**
 * Dado que o usuário está na “Tela 3.2.1 - Novo Time”, para criar ou editar um registro
 * Quando o usuário clica em “Adicionar uma imagem”
-* Então a imagem será salva no banco de dados, em até 10 segundos, e o usuário permanecerá na “Tela 3.2.1 - Novo Time”
+* Então a imagem será salva no banco de dados, em até 10 segundos, e o usuário permanecerá na "Tela 3.2.1 - Novo Time"
 
 
 
