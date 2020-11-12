@@ -4,3 +4,5 @@
 | ------------- | ------------- |
 | Entrar como visitante    | visitante_entrar|
 | Entrar como ADM    | adm_entrar|
+
+[Casos de Aceitação - Acessar programa e Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/acessar_programa.feature)
