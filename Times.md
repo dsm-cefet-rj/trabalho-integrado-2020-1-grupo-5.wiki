@@ -7,3 +7,5 @@
 | Novo Time | novo_time |
 | Editar | edita_time  |
 | Deletar  | deleta_time|
+
+[Casos de Teste de Aceitação - Alterar Times](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/alterar_times.feature)
