@@ -17,3 +17,6 @@
 | Nova Partida  | nova_partida |
 | Editar        | edita_partida |
 | Deletar       | deleta_partida |
+
+
+[Casos de Aceitação - Ver Partidas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/ver_partidas.feature)
