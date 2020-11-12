@@ -20,3 +20,5 @@
 |    + [B]      |adiciona_jogador_B|
 |  Salvar       | salva_partida |
 |  Cancelar   | cancela_partida |
+
+[Casos de Aceitação de Teste - Editar e Adicionar Partida](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/alterar_partidas.feature)
