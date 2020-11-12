@@ -8,4 +8,4 @@
 | Editar | edita_jogador  |
 | Deletar  | deleta_jogador            |
 
-
+[Casos de Teste de Aceitação - Alterar jogadores](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/alterar_jogadores.feature)
