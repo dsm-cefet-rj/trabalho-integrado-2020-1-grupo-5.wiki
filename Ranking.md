@@ -9,3 +9,5 @@
 | Sair          | visitante_sair|
 |nome do jogador|procura_jogador|String[50]
 |[tabela]               |tabela_ranking |
+
+[Casos de Teste de Aceitação - Visualizar Ranking de Jogadores](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/visualizar_ranking_jogadores.feature)
