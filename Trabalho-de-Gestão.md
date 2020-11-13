@@ -1,13 +1,10 @@
 Trabalho de Gestão de Projetos Ti
 1. Definir o escopo macro do projeto (backlog do produto - em formato de histórias de usuário): 
+História 1: Como um torcedor que gosta de se atualizar sobre os jogos devo me orientar pelo app para não perder os detalhes dos jogos do meu time
 
-Historia 1 : Como um técnico responsável pelo desenvolvimento e aperfeiçoamento do meu time, eu quero detalhar todos os dados técnicos do jogo de futebol para que seja possível verificar o desenvolvimento pessoal de cada jogador para o próximo jogo.
+História 2: “Sendo um jornalista da página de futebol gostaria de poder fazer anotações offline para exibir como destaque na minha página os detalhes do jogo sem papel e caneta.
 
-Historia 2: Eu, como jogador desejo saber sem ter que acessar o navegador, apenas clicando no meu aplicativo de telefone, os dados de vitórias e derrotas do time adversário que irei jogar contra.É preciso saber se a vitória é fundamental para subirmos na tabela.
-
-Historia 3: Eu, como torcedor fanático pelo meu time, gostaria de ponturar cada detalhe do meu time, pontuação dos jogos anteriores, os gols de cada jogador fez sem ter que ficar acessando o navegador do meu telefone, pois é muito trabalho.
-
-Historia 4:Eu como jornalista, gostaria de ter uma forma mais eficiente de poder anotar os dados dos jogos de uma forma fácil e intuítiva que sou responsável por fazer o jornalismo, sem ter a necessidade de anotar tudo no papel ou ter que digitar cada passo a passo no computador, é complicado acabar lembrando de todos os jogares de cada time.
+História 3: Sendo um clube de futebol famoso quero uma maneira para promover o meu time porque espero ter maiores chances de conquistar torcedores e ganhar mais apoio e representatividade de torcedores no aplicativo.
 
 2. Definir os principais stakeholders: 
 
