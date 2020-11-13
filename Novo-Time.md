@@ -8,3 +8,5 @@
 | Escudo do time | escudo_time  |
 | Salvar  | salva_time  |
 | Cancelar  | cancela_time  |
+
+[Caso de Teste de Aceitação - Cadastrar Time](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/cypress/integration/cadastrar_time.feature)
