@@ -1,5 +1,6 @@
 Trabalho de Gestão de Projetos Ti
 1. Definir o escopo macro do projeto (backlog do produto - em formato de histórias de usuário): 
+
 História 1: Como um torcedor que gosta de se atualizar sobre os jogos devo me orientar pelo app para não perder os detalhes dos jogos do meu time
 
 História 2: “Sendo um jornalista da página de futebol gostaria de poder fazer anotações offline para exibir como destaque na minha página os detalhes do jogo sem papel e caneta.
