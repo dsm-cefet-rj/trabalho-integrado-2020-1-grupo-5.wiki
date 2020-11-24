@@ -1,11 +1,39 @@
 Trabalho de Gestão de Projetos Ti
 1. Definir o escopo macro do projeto (backlog do produto - em formato de histórias de usuário): 
 
-História 1: Como um torcedor que gosta de se atualizar sobre os jogos devo me orientar pelo app para não perder os detalhes dos jogos do meu time
+História 1
+Como um usuário visitante do aplicativo, gostaria de poder acessar ao software sem a necessidade de login, pois dessa forma conseguirei de forma facilitada consultar as informações desejadas.
 
-História 2: “Sendo um jornalista da página de futebol gostaria de poder fazer anotações offline para exibir como destaque na minha página os detalhes do jogo sem papel e caneta.
+História 2
+Como um usuário visitante do aplicativo, gostaria de poder pesquisar as partidas por data, assim, terei de forma mais prática acesso a visualização da listagem das partidas.
 
-História 3: Sendo um clube de futebol famoso quero uma maneira para promover o meu time porque espero ter maiores chances de conquistar torcedores e ganhar mais apoio e representatividade de torcedores no aplicativo.
+História 3
+Como um usuário visitante do aplicativo, gostaria de poder pesquisar um jogador específico no ranking, podendo consultar facilmente um determinado jogador cadastro no aplicativo e saber detalhes do mesmo.
+
+História 4
+
+Como um usuário administrador do aplicativo, gostaria de poder realizar meu registro pois assim será mais prático para poder alterar dados e incluir partidas, jogadores e listar informações.
+
+História 5
+
+Como um usuário administrador do aplicativo, gostaria de poder remover e editar as informações de uma partida passada ou que tenha sido inserida de forma errada, assim podendo resolver possíveis problemas da mesma.
+
+História 6
+
+Como um usuário administrador do aplicativo, gostaria de poder adicionar novos administradores ao sistema, pois assim será bem prático para poder futuramente organizar as pessoas que auxiliarão na execução do mesmo.
+
+História 7
+
+Como um usuário administrador do aplicativo, gostaria de poder adicionar de forma prática novos times e seus respectivos jogadores para dessa forma haja de forma organizada a listagem e representação dos times e jogadores durante as partidas.
+
+História 8
+
+Como um usuário administrador do aplicativo, gostaria de poder acessar minha conta, desta forma sendo possível a realização dos ajustes necessários como mudança de login e senha.
+
+História 9
+
+Como um usuário administrador do aplicativo, gostaria de poder retirar administradores já cadastrados no aplicativo pois assim será mais prático de organizar um planejamento de suas respectivas funções.
+to enviando aqui p pegar no cel
 
 2. Definir os principais stakeholders: 
 
