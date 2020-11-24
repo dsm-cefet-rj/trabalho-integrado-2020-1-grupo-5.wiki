@@ -2,12 +2,15 @@ Trabalho de Gestão de Projetos Ti
 1. Definir o escopo macro do projeto (backlog do produto - em formato de histórias de usuário): 
 
 História 1
+
 Como um usuário visitante do aplicativo, gostaria de poder acessar ao software sem a necessidade de login, pois dessa forma conseguirei de forma facilitada consultar as informações desejadas.
 
 História 2
+
 Como um usuário visitante do aplicativo, gostaria de poder pesquisar as partidas por data, assim, terei de forma mais prática acesso a visualização da listagem das partidas.
 
 História 3
+
 Como um usuário visitante do aplicativo, gostaria de poder pesquisar um jogador específico no ranking, podendo consultar facilmente um determinado jogador cadastro no aplicativo e saber detalhes do mesmo.
 
 História 4
