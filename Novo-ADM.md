@@ -4,8 +4,8 @@
 | Nome na tela  | id            |Faixa de valores|Obrigatório|
 | ------------- | ------------- |----------------|-----------|
 | Voltar | voltar_adms |
-| Nome| nome_adm | String: 0-50 caracteres| Obrigatório
-| Senha | senha_adm  | String: 0-50 caracteres| Obrigatório
+| Nome| nome_adm | String: 1-50 caracteres| Obrigatório
+| Senha | senha_adm  | String: 8-50 caracteres| Obrigatório
 | Salvar  | salva_time  |
 | Cancelar  | cancela_time  |
 
