@@ -4,7 +4,7 @@
 | Nome na tela  | id            |Faixa de valores|Obrigatório|
 | ------------- | ------------- |----------------|-----------|
 | Voltar | voltar_times |
-| Nome do time | nome_time | String: 0-50 caracteres| Obrigatório
+| Nome do time | nome_time | String: 1-50 caracteres| Obrigatório
 | Escudo do time | escudo_time  |         | Não-obrigatório
 | Salvar  | salva_time  |
 | Cancelar  | cancela_time  |
