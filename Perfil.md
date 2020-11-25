@@ -3,8 +3,8 @@
 | Nome na tela  | id            |Faixa de valores|Obrigatório|
 | ------------- | ------------- |----------------|-----------|
 | Voltar        | voltar |
-| Nome          | nome_perfil  |String: 0-50 caracteres|Obrigatório
-| Usuario | usuario_perfil | String: 0-50 caracteres| Obrigatório
+| Nome          | nome_perfil  |String: 1-50 caracteres|Obrigatório
+| Usuario | usuario_perfil | String: 1-50 caracteres| Obrigatório
 | Alterar Senha | alterar_senha  |
 | Salvar | salva_jogador  |
 | Cancelar  | cancela_jogador  |
