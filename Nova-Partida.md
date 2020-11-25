@@ -6,15 +6,15 @@
 | ------------- | ------------- |------------------------------|-----------|
 | Voltar        |voltar_partidas|
 | Data          |data_partida   |Data: 01/01/2018-data atual   |Obrigatório
-| Árbitro       |arbitro_partida|String: 0-50 caracteres       |Obrigatório
-| Local         |local_partida  |String: 0-50 caracteres       |Obrigatório
-| Time A        |time_A         |String: 0-50 caracteres       |Obrigatório
+| Árbitro       |arbitro_partida|String: 1-50 caracteres       |Obrigatório
+| Local         |local_partida  |String: 1-50 caracteres       |Obrigatório
+| Time A        |time_A         |String: 1-50 caracteres       |Obrigatório
 | [Gols do time A]              |gols_time_A    |Numeric: 0-99 |Obrigatório
-| Time B        |time_B         |String: 0-50 caracteres       |Obrigatório
+| Time B        |time_B         |String: 1-50 caracteres       |Obrigatório
 | [Gols do Time B]           |gols_time_B    |Numeric: 0-99    |Obrigatório
-|   Jogador     |jogador_A      |String: 0-50 caracteres       |Obrigatório
+|   Jogador     |jogador_A      |String: 1-50 caracteres       |Obrigatório
 |    Gols       |gols_jogador_A |Numeric: 0-99                 |Obrigatório
-|    Jogador    |jogador_B      |String: 0-50 caracteres       |Obrigatório
+|    Jogador    |jogador_B      |String: 1-50 caracteres       |Obrigatório
 |    Gols       |gols_jogador_B |Numeric: 0-99                 |Obrigatório
 |    + [A]      |adiciona_jogador_A|
 |    + [B]      |adiciona_jogador_B|
