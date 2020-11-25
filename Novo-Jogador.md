@@ -4,7 +4,7 @@
 | Nome na tela  | id            |Faixa de valores|Obrigatório|
 | ------------- | ------------- |----------------|-----------|
 | Voltar        | voltar_jogador|
-| Nome          | nome_jogador  |String:0-50 caracteres|Obrigatório
+| Nome          | nome_jogador  |String:1-50 caracteres|Obrigatório
 | Data de nascimento | data_nascimento_jogador|01/01/1900 - data atual|Obrigatório
 | Salvar | salva_jogador  |
 | Cancelar  | cancela_jogador  |
