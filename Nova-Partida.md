@@ -2,20 +2,20 @@
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/prototipo_futadm/Perfil%20de%20Acesso:%20ADM/Nova%20Partida.png)
 
-| Nome na tela          | id    |Faixa de valores|
-| ------------- | ------------- |----------------|
+| Nome na tela          | id    |Faixa de valores              |Obrigatório|
+| ------------- | ------------- |------------------------------|-----------|
 | Voltar        |voltar_partidas|
-| Data          |data_partida   |
-| Árbitro       |arbitro_partida|String [50]
-| Local         |local_partida  |String [50]
-| Time A        |time_A         |String[50]
-| [Gols do time A]              |gols_time_A    |Numeric: 0-99
-| Time B        |time_B         |String[50]
-| [Gols do Time B]           |gols_time_B    |Numeric: 0-99
-|   Jogador     |jogador_A      |String[50]
-|    Gols       |gols_jogador_A |Numeric: 0-99
-|    Jogador    |jogador_B      |String[50]
-|    Gols       |gols_jogador_B |Numeric: 0-99
+| Data          |data_partida   |Data: 01/01/2018-data atual   |Obrigatório
+| Árbitro       |arbitro_partida|String: 0-50 caracteres       |Obrigatório
+| Local         |local_partida  |String: 0-50 caracteres       |Obrigatório
+| Time A        |time_A         |String: 0-50 caracteres       |Obrigatório
+| [Gols do time A]              |gols_time_A    |Numeric: 0-99 |Obrigatório
+| Time B        |time_B         |String: 0-50 caracteres       |Obrigatório
+| [Gols do Time B]           |gols_time_B    |Numeric: 0-99    |Obrigatório
+|   Jogador     |jogador_A      |String: 0-50 caracteres       |Obrigatório
+|    Gols       |gols_jogador_A |Numeric: 0-99                 |Obrigatório
+|    Jogador    |jogador_B      |String: 0-50 caracteres       |Obrigatório
+|    Gols       |gols_jogador_B |Numeric: 0-99                 |Obrigatório
 |    + [A]      |adiciona_jogador_A|
 |    + [B]      |adiciona_jogador_B|
 |  Salvar       | salva_partida |
