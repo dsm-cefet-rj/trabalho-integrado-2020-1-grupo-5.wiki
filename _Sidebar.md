@@ -18,5 +18,7 @@
     * [Novo ADM](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Novo-ADM)
 * [Perfil](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Perfil)
 
+**Artefatos**
+* [Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Burndown-Chart)
 [comment]: # ( [Especificações dos Testes de Aceitação] )
 [comment]: # (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
