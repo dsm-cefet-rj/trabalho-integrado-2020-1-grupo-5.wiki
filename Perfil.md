@@ -1,4 +1,4 @@
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/prototipo_futadm/Perfil%20de%20Acesso:%20ADM/Perfil.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/prototipo_futadm/Perfil%20de%20Acesso_%20ADM/Perfil.png)
 
 | Nome na tela  | id            |Faixa de valores|Obrigatório|
 | ------------- | ------------- |----------------|-----------|
