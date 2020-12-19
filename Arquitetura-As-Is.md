@@ -1,0 +1,1 @@
+Classes de modelo: /src/back-end/models/Adms, Jogadores, Partidas, Times.
