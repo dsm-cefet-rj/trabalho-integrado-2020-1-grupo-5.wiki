@@ -22,5 +22,9 @@
 * [Burndown Chart](https://teams.microsoft.com/l/file/63BB6AD3-C799-4EF4-A35C-CC37102C6399?tenantId=8eeca404-a47d-4555-a2d4-0f3619041c9c&fileType=xlsx&objectUrl=https%3A%2F%2Fcefetrjbr.sharepoint.com%2Fsites%2FTI-Grupo5%2FDocumentos%20Compartilhados%2FGeneral%2FBurndown%20Chart.xlsx&baseUrl=https%3A%2F%2Fcefetrjbr.sharepoint.com%2Fsites%2FTI-Grupo5&serviceName=teams&threadId=19:b09b5b93583d4a98865dae3cee256849@thread.tacv2&groupId=ec39acd1-cf9a-4a75-bedb-d312b75c5478)
 * [Sprint Review e retrospectiva](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Sprint-Review-e-Retrospectiva)
 
+**Arquitetura**
+
+* [Arquitetura As-Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Arquitetura-As-Is)
+
 [comment]: # ( [Especificações dos Testes de Aceitação] )
 [comment]: # (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
