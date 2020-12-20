@@ -1,7 +1,11 @@
 Sugestões de arquitetura:
 
 - Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
-- Dividir a pasta /src/front-end/components em 3 sub-pastas, mesclando com a pasta /src/back-end criando as pastas models, controllers, views;
+- Dividir a pasta /src/front-end/components em 3 sub-pastas, mesclando com a pasta /src/back-end criando as pastas models, controllers, views:
+  * src/
+     * models/
+     * controllers/
+     * views/
 
  Models:
 * /src/back-end/models/Adms.js
