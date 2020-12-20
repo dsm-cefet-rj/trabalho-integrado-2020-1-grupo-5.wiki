@@ -21,3 +21,5 @@ Front-end: view e control do projeto.
 * App.js: arquivo raiz, que chama o restante do aplicativo na parte do front-end. Nele há o provider que recebe a store.
 * Store.js: armazena o estado da aplicação, os reducers do slice lidam com as diferentes partes do estado.
 * Utils: onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc).
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/arquitetura_as_is.png)
