@@ -15,10 +15,10 @@ Sugestões de arquitetura:
 * Times.js
 
  Controllers:
-* AdmSchema.js e AdmsSlice.js
-* JogadorSchema.js e JogadoresSlice.js
-* PartidaSchema.js e PartidasSlice.js
-* TimeSchema.js e TimesSlice.js
+* adms.js, AdmSchema.js e AdmsSlice.js
+* jogadores.js, JogadorSchema.js e JogadoresSlice.js
+* partidas.js, PartidaSchema.js e PartidasSlice.js
+* times.js, TimeSchema.js e TimesSlice.js
 
  Views:
 * FormAdm.js, TabelaAdms.js, LinhaAdn.js, VisualizarAdm.js, ListagemAdm.js
