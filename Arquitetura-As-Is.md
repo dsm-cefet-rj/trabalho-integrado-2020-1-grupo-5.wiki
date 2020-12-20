@@ -14,10 +14,10 @@ Classes de controle:
 * src/front-end/components/times/TimeSchema.js e TimesSlice.js
 
 Classes de visão:
-* src/front-end/components/adms/FormAdm.js, TabelaAdms.js
-* src/front-end/components/jogadores/FormJogador.js, TabelaJogadores.js
-* src/front-end/components/partidas/FormPartida.js,TabelaPartidas.js
-* src/front-end/components/times/FormTime.js, TabelaTimes.js
+* src/front-end/components/adms/FormAdm.js, TabelaAdms.js, LinhaAdn.js, VisualizarAdm.js, ListagemAdm.js
+* src/front-end/components/jogadores/FormJogador.js, TabelaJogadores.js, LinhaJogador.js, VisualizarJogador.js, ListagemJogador.js
+* src/front-end/components/partidas/FormPartida.js,TabelaPartidas.js, LinhaPartida.js, VisualizarPartida.js, ListagemPartida.js
+* src/front-end/components/times/FormTime.js, TabelaTimes.js, LinhaTime.js, VisualizarTime.js, ListagemTime.js
 
 Back-end: model do projeto
 * Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
