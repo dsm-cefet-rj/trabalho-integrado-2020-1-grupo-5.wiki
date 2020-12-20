@@ -25,6 +25,7 @@
 **Arquitetura**
 
 * [Arquitetura As-Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Arquitetura-As-Is)
+* [Arquitetura To-Be] (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Arquitetura-To-Be)
 
 [comment]: # ( [Especificações dos Testes de Aceitação] )
 [comment]: # (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
