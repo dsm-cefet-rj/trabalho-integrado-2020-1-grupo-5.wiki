@@ -25,3 +25,7 @@ Front-end: view e control do projeto.
 * index.js: ponto de entrada da aplicação.
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/arquitetura_as_is.png)
+
+* Diagrama de Componentes:
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
