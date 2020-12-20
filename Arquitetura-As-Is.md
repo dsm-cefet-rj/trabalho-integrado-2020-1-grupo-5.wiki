@@ -13,6 +13,12 @@ Classes de controle:
 * src/front-end/components/partidas/PartidaSchema.js e PartidasSlice.js
 * src/front-end/components/times/TimeSchema.js e TimesSlice.js
 
+Classes de visão:
+* src/front-end/components/adms/FormAdm.js, TabelaAdms.js
+* src/front-end/components/jogadores/FormJogador.js, TabelaJogadores.js
+* src/front-end/components/partidas/FormPartida.js,TabelaPartidas.js
+* src/front-end/components/times/FormTime.js, TabelaTimes.js
+
 Back-end: model do projeto
 * Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
 * Routes: onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end.
