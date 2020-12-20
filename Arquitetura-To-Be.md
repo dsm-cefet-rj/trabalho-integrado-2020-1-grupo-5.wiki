@@ -7,6 +7,7 @@ Sugestões de arquitetura:
      * controllers/
      * views/
 
+
  Models:
 * Adms.js
 * Jogadores.js
@@ -25,5 +26,7 @@ Sugestões de arquitetura:
 * FormPartida.js,TabelaPartidas.js, LinhaPartida.js, VisualizarPartida.js, ListagemPartida.js
 * FormTime.js, TabelaTimes.js, LinhaTime.js, VisualizarTime.js, ListagemTime.js
 
+
+3. Incorporar as classes Linha*.js e Tabela*.js nas classes Listagem*.js.
 
 
