@@ -30,3 +30,9 @@ Sugestões de arquitetura:
 3. Incorporar as classes Linha*.js e Tabela*.js nas classes Listagem*.js.
 
 
+Motivações:
+1 - Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
+2 - Adequar e padronizar a localização dos arquivos;
+3 - 
+
+
