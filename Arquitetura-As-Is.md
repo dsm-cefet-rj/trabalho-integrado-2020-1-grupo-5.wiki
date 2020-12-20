@@ -22,7 +22,7 @@ Front-end: view e control do projeto.
 * Store.js: armazena o estado da aplicação, os reducers do slice lidam com as diferentes partes do estado.
 * Utils: onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc).
 * utils.js: onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc).
-* components: onde estão os componentes funcionais e componentes de classe da aplicação.
+* components: onde estão os componentes funcionais e componentes de classe da aplicação separadas por funcionalidade.
 * index.js: ponto de entrada da aplicação.
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/arquitetura_as_is.png)
