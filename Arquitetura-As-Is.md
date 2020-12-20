@@ -12,3 +12,10 @@ Classes de controle:
 * src/front-end/components/jogadores/JogadorSchema.js e JogadoresSlice.js
 * src/front-end/components/partidas/PartidaSchema.js e PartidasSlice.js
 * src/front-end/components/times/TimeSchema.js e TimesSlice.js
+
+Back-end: model do projeto
+*Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
+* Routes: onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end.
+Front-end: view e control do projeto.
+* App.js: arquivo raiz, que chama o restante do aplicativo na parte do front-end. Nele há o provider que recebe a store.
+* Utils: onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc).
