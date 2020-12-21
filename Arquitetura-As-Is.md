@@ -1,40 +1,43 @@
 
-Padrão identificado: Classes de modelo separadas (src/back-end/models) e classes de controle e de visualização juntas (src/front-end/components);
+**Padrão identificado**: Classes de modelo separadas (src/back-end/models) e classes de controle e de visualização juntas (src/front-end/components);
 
-Classes de modelo:
+**Classes de modelo:**
 * /src/back-end/models/adms.js
 * /src/back-end/models/jogadores.js
 * /src/back-end/models/partidas.js
 * /src/back-end/models/times.js
 
-Classes de controle:
+**Classes de controle:**
 * src/front-end/components/adms/AdmsSlice.js
 * src/front-end/components/jogadores/JogadoresSlice.js
 * src/front-end/components/partidas/PartidasSlice.js
 * src/front-end/components/times/TimesSlice.js
 
-Classes de visão:
+**Classes de visão:**
 * src/front-end/components/adms/FormAdm.js, TabelaAdms.js, LinhaAdm.js, VisualizarAdm.js, ListagemAdm.js e AdmSchema.js
 * src/front-end/components/jogadores/FormJogador.js, TabelaJogadores.js, LinhaJogador.js, VisualizarJogador.js, ListagemJogador.js e JogadorSchema.js
 * src/front-end/components/partidas/FormPartida.js,TabelaPartidas.js, LinhaPartida.js, VisualizarPartida.js, ListagemPartida.js e PartidaSchema.js
 * src/front-end/components/times/FormTime.js, TabelaTimes.js, LinhaTime.js, VisualizarTime.js, ListagemTime.js e TimeSchema.js
 
-Testes de aceitação:
+**Testes de aceitação:**
 * src/front-end/cypress/integration
 
-Back-end: model do projeto
+**Back-end:** model do projeto
 * Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
 * Routes: onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end.
 
-Front-end: view e control do projeto.
+**Front-end:** view e control do projeto.
 * App.js: arquivo raiz, que chama o restante do aplicativo na parte do front-end. Nele há o provider que recebe a store.
 * Store.js: armazena o estado da aplicação, os reducers do slice lidam com as diferentes partes do estado.
 * utils.js: onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc).
 * components: onde estão os componentes funcionais e componentes de classe da aplicação separadas por funcionalidade.
 * index.js: ponto de entrada da aplicação.
 
+* Diagrama de implantação:
+
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/arquitetura_as_is.png)
 
 * Diagrama de Componentes:
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
+[Diagrama de Componentes em alta resolução](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
