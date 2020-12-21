@@ -22,7 +22,7 @@
 **Testes de aceitação:**
 * src/front-end/cypress/integration
 
-**Back-end:** model do projeto
+**Back-end:** model do projeto.
 * Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
 * Routes: onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end.
 
