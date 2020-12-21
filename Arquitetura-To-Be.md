@@ -1,6 +1,7 @@
 Sugestões de arquitetura:
 
 1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
+
 2. Dividir a pasta /src/front-end/components em 3 sub-pastas, mesclando com a pasta /src/back-end criando as pastas models, controllers, views:
   * src/
      * models/
@@ -29,11 +30,14 @@ Sugestões de arquitetura:
 
 3. Incorporar as classes Linha*.js e Tabela*.js nas classes Listagem*.js.
 
+4. Definir uma super classe que será uma interface para as classes Slices.
+
 
 Motivações:
 1. Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
 2. Adequar e padronizar a localização dos arquivos;
 3. A classe Listagem contém a Tabela, que contém uma coleção de Linhas, toda a listagem de elementos deve ser feita em uma só classe para facilitar a manutenção e evolução do sistema.
+4. Padronizar os métodos que as classes Slices possuirão de forma a manter a semelhança entre as funcionalidades que elas possuem.
 
 
 * Diagrama de Componentes da arquitetura sugerida:
