@@ -10,10 +10,10 @@ Sugestões de arquitetura:
 
 
  Models:
-* Adms.js
-* Jogadores.js
-* Partidas.js
-* Times.js
+* adms.js
+* jogadores.js
+* partidas.js
+* times.js
 
  Controllers:
 * adms.js(pasta routes), AdmSchema.js e AdmsSlice.js
