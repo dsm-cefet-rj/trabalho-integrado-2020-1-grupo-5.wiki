@@ -2,10 +2,10 @@
 Padrão identificado: Classes de modelo separadas (src/back-end/models) e classes de controle e de visualização juntas (src/front-end/components);
 
 Classes de modelo:
-* /src/back-end/models/Adms.js
-* /src/back-end/models/Jogadores.js
-* /src/back-end/models/Partidas.js
-* /src/back-end/models/Times.js
+* /src/back-end/models/adms.js
+* /src/back-end/models/jogadores.js
+* /src/back-end/models/partidas.js
+* /src/back-end/models/times.js
 
 Classes de controle:
 * src/front-end/components/adms/AdmsSlice.js
