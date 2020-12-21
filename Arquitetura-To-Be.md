@@ -41,6 +41,6 @@ Motivações:
 
 
 * Diagrama de Componentes da arquitetura sugerida:
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/ComponentDiagram_to_be.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component_Diagram_to_be.png)
 
-[- Diagrama de componentes to-be em alta resolução](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/ComponentDiagram_to_be.png)
+[- Diagrama de componentes to-be em alta resolução](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component_Diagram_to_be.png)
