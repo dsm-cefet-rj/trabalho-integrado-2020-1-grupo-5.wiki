@@ -31,9 +31,9 @@ Sugestões de arquitetura:
 
 
 Motivações:
-1 - Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
-2 - Adequar e padronizar a localização dos arquivos;
-3 - A classe Listagem contém a Tabela, que contém uma coleção de Linhas, toda a listagem de elementos deve ser feita em uma só classe para facilitar a manutenção e evolução do sistema.
+1. Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
+2. Adequar e padronizar a localização dos arquivos;
+3. A classe Listagem contém a Tabela, que contém uma coleção de Linhas, toda a listagem de elementos deve ser feita em uma só classe para facilitar a manutenção e evolução do sistema.
 
 
 * Diagrama de Componentes da arquitetura sugerida:
