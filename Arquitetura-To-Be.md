@@ -37,7 +37,7 @@ Motivações:
 1. Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
 2. Adequar e padronizar a localização dos arquivos;
 3. A classe Listagem contém a Tabela, que contém uma coleção de Linhas, toda a listagem de elementos deve ser feita em uma só classe para facilitar a manutenção e evolução do sistema.
-4. Padronizar os métodos que as classes Slices possuirão de forma a manter a semelhança entre as funcionalidades que elas possuem.
+4. Padronizar os métodos que as classes Slices possuirão de forma a manter a semelhança entre as funcionalidades que elas possuem e prevenir a repetição de código desnecessária.
 
 
 * Diagrama de Componentes da arquitetura sugerida:
