@@ -1,0 +1,1 @@
+**Táticas escolhidas para atendimento aos requisitos não-funcionais:
