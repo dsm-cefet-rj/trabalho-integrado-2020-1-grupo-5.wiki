@@ -63,7 +63,9 @@ Classes de modelo separadas (src/back-end/models) e classes de controle e de vis
 |components| onde estão os componentes funcionais e componentes de classe da aplicação separadas por funcionalidade|
 | index.js|ponto de entrada da aplicação|
 
-* Diagrama de Componentes:
+***
+
+## **Diagrama de Componentes**:
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
 [Diagrama de Componentes em alta resolução](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
