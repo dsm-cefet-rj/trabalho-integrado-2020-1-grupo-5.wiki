@@ -36,12 +36,14 @@ Utilização do padrão arquitetural Flux através do uso da biblioteca Redux:
 * Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
 * Routes: onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end.
 
-**Front-end:** view e control do projeto.
-* App.js: arquivo raiz, que chama o restante do aplicativo na parte do front-end. Nele há o provider que recebe a store.
-* Store.js: armazena o estado da aplicação, os reducers do slice lidam com as diferentes partes do estado.
-* utils.js: onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc).
-* components: onde estão os componentes funcionais e componentes de classe da aplicação separadas por funcionalidade.
-* index.js: ponto de entrada da aplicação.
+|Arquivo/Componente | Responsabilidade|
+|:------------:    |:-----------|
+|Front-end| view e control do projeto|
+|App.js| arquivo raiz, que chama o restante do aplicativo na parte do front-end. Nele há o provider que recebe a store|
+| Store.js| armazena o estado da aplicação, os reducers do slice lidam com as diferentes partes do estado|
+|utils.js| onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc)|
+|components| onde estão os componentes funcionais e componentes de classe da aplicação separadas por funcionalidade|
+| index.js|ponto de entrada da aplicação|
 
 * Diagrama de Componentes:
 
