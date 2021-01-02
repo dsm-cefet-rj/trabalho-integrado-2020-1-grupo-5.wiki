@@ -1,8 +1,8 @@
 ## **Arquitetura identificada**:
 Utilização da arquitetura Redux:
 * Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
-* Alterações nos estados iniciada pela emissão de _actions_ 
-* Mudanças nos estados devolvidas pelos reducers
+* Alterações nos estados iniciadas pela emissão de _actions_ 
+* Mudanças nos estados devolvidas pelos _reducers_
 
 ***
 
