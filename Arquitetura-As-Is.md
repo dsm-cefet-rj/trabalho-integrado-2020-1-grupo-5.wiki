@@ -11,7 +11,7 @@ Utilização da arquitetura Redux:
 * **Render Props**: utilização dos props para compartilhar estados entre componente.
 * **Controlled Components**: utilização dos componentes controlados para lidar com os estados dos formulários.
 * **Observer**: os observers são os componentes que guardam o estado, assim, sempre que o slice do estado que o componente está observando muda, o componente é renderizado novamente. O observer observa apenas o slice relevante do estado da aplicação e é atualizado apenas quando necessário. 
-* **Singleton**: utilização de apenas um store para a aplicação. Como foi utilizado o redux, só pode haver uma state tree, o que também é uma implementação so singleton.
+* **Singleton**: utilização de apenas um store para a aplicação. Como foi utilizado o redux, só pode haver uma state tree, o que também é uma implementação do singleton.
 * **Command**: o store atua como receiver, as actions como commands e os dispatchers como executors.
 
 ***
