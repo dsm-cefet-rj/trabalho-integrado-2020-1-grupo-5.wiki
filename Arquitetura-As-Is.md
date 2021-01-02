@@ -4,6 +4,9 @@
 * Render Props
 * Controlled Components
 
+Utilização do padrão arquitetural Flux através do uso da biblioteca Redux:
+* Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
+
 **Padrão identificado**: Classes de modelo separadas (src/back-end/models) e classes de controle e de visualização juntas (src/front-end/components);
 
 **Classes de modelo:**
