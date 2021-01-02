@@ -1,4 +1,4 @@
-## **Arquitetura identificada**:
+## **Arquitetura identificada**
 Utilização da arquitetura Redux:
 * Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
 * Alterações nos estados iniciadas pela emissão de _actions_ 
@@ -6,7 +6,7 @@ Utilização da arquitetura Redux:
 
 ***
 
-## **Design patterns identificados**:
+## **Design patterns identificados**
 * **Stateless Components**: componentes sempre renderizam a mesma coisa ou apenas o que é passado para eles via props.
 * **Render Props**: utilização dos props para compartilhar estados entre componente.
 * **Controlled Components**: utilização dos componentes controlados para lidar com os estados dos formulários.
@@ -66,7 +66,7 @@ Classes de modelo separadas (src/back-end/models) e classes de controle e de vis
 
 ***
 
-## **Diagrama de Componentes**:
+## **Diagrama de Componentes**
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
 [Diagrama de Componentes em alta resolução](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
