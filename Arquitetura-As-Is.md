@@ -1,4 +1,4 @@
-**Design patterns identificados**:
+## **Design patterns identificados**:
 * Stateless Components
 * Conditional Rendering
 * Render Props
@@ -32,13 +32,19 @@ Utilização do padrão arquitetural Flux através do uso da biblioteca Redux:
 **Testes de aceitação:**
 * src/front-end/cypress/integration
 
-**Back-end:** model do projeto.
-* Models: onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados.
-* Routes: onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end.
+### Descrição da Arquitetura
+
+**Back-end:** model do projeto
+
+|Componente | Responsabilidade|
+|:------------:    |:-----------|
+|Models| onde são definidos todos os atributos das models, ou seja, todas as informações de uma determinada tabela do banco de dados|
+|Routes| onde estão definidas as rotas do projeto, que permitem a conexão do front-end com o back-end|
+
+**Front-end:** view e control do projeto
 
 |Arquivo/Componente | Responsabilidade|
 |:------------:    |:-----------|
-|Front-end| view e control do projeto|
 |App.js| arquivo raiz, que chama o restante do aplicativo na parte do front-end. Nele há o provider que recebe a store|
 | Store.js| armazena o estado da aplicação, os reducers do slice lidam com as diferentes partes do estado|
 |utils.js| onde ficam configurações que podem ser úteis e utilizáveis em várias partes do projeto (strings, rotas,etc)|
