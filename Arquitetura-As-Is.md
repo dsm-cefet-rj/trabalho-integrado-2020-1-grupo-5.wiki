@@ -1,3 +1,8 @@
+**Design patterns identificados**:
+* Stateless Components
+* Conditional Rendering
+* Render Props
+* Controlled Components
 
 **Padrão identificado**: Classes de modelo separadas (src/back-end/models) e classes de controle e de visualização juntas (src/front-end/components);
 
