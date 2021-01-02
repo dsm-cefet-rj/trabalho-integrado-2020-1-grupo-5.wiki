@@ -1,3 +1,9 @@
+## **Arquitetura identificada**:
+Utilização da arquitetura Redux:
+* Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
+* Alterações nos estados iniciada pela emissão de _actions_ 
+* Mudanças nos estados devolvidas pelos reducers
+
 ## **Design patterns identificados**:
 * Stateless Components: componentes sempre renderizam a mesma coisa ou apenas o que é passado para eles via props.
 * Render Props: utilização dos props para compartilhar estados entre componente.
@@ -6,10 +12,6 @@
 * Singleton: utilização de apenas um store para a aplicação. Como foi utilizado o redux, só pode haver uma state tree, o que também é uma implementação so singleton.
 * Command: o store atua como receiver, as actions como commands e os dispatchers como executors.
 
-Utilização da arquitetura Redux:
-* Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
-* Alterações nos estados iniciada pela emissão de _actions_ 
-* Mudanças nos estados desvolvidas pelos reducers
 
 **Padrão identificado**: Classes de modelo separadas (src/back-end/models) e classes de controle e de visualização juntas (src/front-end/components);
 
