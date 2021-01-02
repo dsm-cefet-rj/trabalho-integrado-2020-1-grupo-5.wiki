@@ -1,9 +1,10 @@
 ## **Design patterns identificados**:
-* Stateless Components
-* Conditional Rendering
-* Render Props
-* Controlled Components
-* Observer: os observers são os componentes que guardam o estado, assim, sempre que o slice do estado que o componente está observando mudar, o componente será renderizado novamente. O observer observa apenas o slice relevante do estado da aplicação e é atualizado apenas quando necessário. 
+* Stateless Components: componentes sempre renderizam a mesma coisa ou apenas o que é passado para eles via props.
+* Render Props: utilização dos props para compartilhar estados entre componente.
+* Controlled Components: utilização dos componentes controlados para lidar com os estados dos formulários.
+* Observer: os observers são os componentes que guardam o estado, assim, sempre que o slice do estado que o componente está observando muda, o componente é renderizado novamente. O observer observa apenas o slice relevante do estado da aplicação e é atualizado apenas quando necessário. 
+* Singleton: utilização de apenas um store para a aplicação. 
+* Command: utilização das actions do redux para encapsular uma requisição parametrizada como objeto.
 
 Utilização da arquitetura Redux:
 * Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
