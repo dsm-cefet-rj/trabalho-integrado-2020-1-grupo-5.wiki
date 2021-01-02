@@ -3,7 +3,7 @@
 * Conditional Rendering
 * Render Props
 * Controlled Components
-* Observer: os observers são os componentes que guardam o estado. O observer observa apenas o slice relevante do estado da aplicação e é atualizado apenas quando necessário. 
+* Observer: os observers são os componentes que guardam o estado, assim, sempre que o slice do estado que o componente está observando mudar, o componente será renderizado novamente. O observer observa apenas o slice relevante do estado da aplicação e é atualizado apenas quando necessário. 
 
 Utilização da arquitetura Redux:
 * Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
