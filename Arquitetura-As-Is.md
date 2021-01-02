@@ -33,10 +33,6 @@
 * components: onde estão os componentes funcionais e componentes de classe da aplicação separadas por funcionalidade.
 * index.js: ponto de entrada da aplicação.
 
-* Diagrama de implantação:
-
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/arquitetura_as_is.png)
-
 * Diagrama de Componentes:
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component-Diagram.png)
