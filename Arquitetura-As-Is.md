@@ -4,7 +4,7 @@
 * Controlled Components: utilização dos componentes controlados para lidar com os estados dos formulários.
 * Observer: os observers são os componentes que guardam o estado, assim, sempre que o slice do estado que o componente está observando muda, o componente é renderizado novamente. O observer observa apenas o slice relevante do estado da aplicação e é atualizado apenas quando necessário. 
 * Singleton: utilização de apenas um store para a aplicação. 
-* Command: utilização das actions do redux para encapsular uma requisição parametrizada como objeto.
+* Command: o store atua como receiver, as actions como commands e os dispatchers como executors.
 
 Utilização da arquitetura Redux:
 * Todo o estado da aplicação armazenado em [store.js](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/src/front-end/src/Store.js), em atenção ao princípio do Single source of truth.
