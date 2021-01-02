@@ -1,5 +1,7 @@
 Sugestões de arquitetura:
 
+Criar fábrica de reducers, usando o Strategy pattern.
+
 1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
 
 2. Dividir a pasta /src/front-end/components em 3 sub-pastas, mesclando com a pasta /src/back-end criando as pastas models, controllers, views:
