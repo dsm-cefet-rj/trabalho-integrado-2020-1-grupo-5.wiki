@@ -14,6 +14,7 @@ Utilização da arquitetura Redux:
 * **Singleton**: utilização de apenas um store para a aplicação. Como foi utilizado o redux, só pode haver uma state tree, o que também é uma implementação do singleton.
 * **Command**: o store atua como receiver, as actions como commands e os dispatchers como executors.
 * **Adapter**: utilização de adapters para fazer a interface com os modelos de dados dos componentes da aplicação.
+* **Decorator**: reutilização da lógica dos componentes renderizados. 
 
 ***
 
