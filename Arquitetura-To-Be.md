@@ -1,6 +1,7 @@
-Sugestões de arquitetura:
+## Sugestões de arquitetura:
 
-Criar fábrica de reducers, usando o Strategy pattern.
+* Criar fábrica de reducers, usando o Strategy pattern, evitando, assim, a repetição desnecessária de código.
+
 
 1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
 
