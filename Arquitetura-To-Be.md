@@ -6,6 +6,19 @@
 
 
 ***
+## Estrutura do Projeto
+
+A estrutura adotada é adequada para um projeto do tipo _Single Page Application_; contudo, as routes no back-end estão carregadas de responsabilidades. Assim, nossa sugestão é de manter a configuração das routes em um único arquivo e criar um módulo controllers e outro módulo middleware, conforme abaixo: 
+
+**src/back-end:**
+
+* models/
+* controllers/
+* middlewares/
+* routes.js
+
+
+**src/front-end:**
 
 1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
 
