@@ -15,6 +15,7 @@ Utilização da arquitetura Redux:
 * **Command**: o store atua como receiver, as actions como commands e os dispatchers como executors.
 * **Adapter**: utilização de adapters para fazer a interface com os modelos de dados dos componentes da aplicação.
 * **Decorator**: reutilização da lógica dos componentes renderizados. 
+* **State**: componentes mudam de comportamento de acordo com seu estado.
 
 ***
 
