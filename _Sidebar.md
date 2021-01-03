@@ -29,5 +29,9 @@
 * [Arquitetura To-Be](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Arquitetura-To-Be)
 * [Táticas Arquiteturais](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/T%C3%A1ticas-arquiteturais)
 
+**Requisitos Não-funcionais**
+
+* [Usabilidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Requisitos-Não-Funcionais---Usabilidade)
+
 [comment]: # ( [Especificações dos Testes de Aceitação] )
 [comment]: # (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
