@@ -33,9 +33,6 @@
 
 * [Usabilidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Requisitos-Não-Funcionais---Usabilidade)
 * [Segurança](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Requisitos-Não-funcionais---Segurança)
-
-**Performance**
-
 * [Performance Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Performance-Lighthouse)
 
 [comment]: # ( [Especificações dos Testes de Aceitação] )
