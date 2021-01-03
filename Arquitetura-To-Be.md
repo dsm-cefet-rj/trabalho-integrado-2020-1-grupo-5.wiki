@@ -33,7 +33,7 @@ A estrutura adotada é adequada para um projeto do tipo _Single Page Application
 4. Padronizar os métodos que as classes Slices possuirão de forma a manter a semelhança entre as funcionalidades que elas possuem e prevenir a repetição de código desnecessária.
 
 
-* Diagrama de Componentes da arquitetura sugerida:
+## **Diagrama de Componentes da arquitetura sugerida**
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component_Diagram_to_be.png)
 
 [- Diagrama de componentes to-be em alta resolução](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/blob/main/docs/Component_Diagram_to_be.png)
