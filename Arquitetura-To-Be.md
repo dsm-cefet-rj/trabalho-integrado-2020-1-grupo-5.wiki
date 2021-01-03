@@ -20,43 +20,15 @@ A estrutura adotada é adequada para um projeto do tipo _Single Page Application
 
 **src/front-end:**
 
-1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
-
-2. Dividir a pasta /src/front-end/components em 3 sub-pastas, mesclando com a pasta /src/back-end criando as pastas models, controllers, views:
-  * src/
-     * models/
-     * controllers/
-     * views/
-
-
- Models:
-* adms.js
-* jogadores.js
-* partidas.js
-* times.js
-
- Controllers:
-* adms.js(pasta routes), AdmsSlice.js
-* jogadores.js(pasta routes), JogadoresSlice.js
-* partidas.js(pasta routes), PartidasSlice.js
-* times.js(pasta routes), TimesSlice.js
-
- Views:
-* FormAdm.js, TabelaAdms.js, LinhaAdm.js, VisualizarAdm.js, ListagemAdm.js
-* FormJogador.js, TabelaJogadores.js, LinhaJogador.js, VisualizarJogador.js, ListagemJogador.js
-* FormPartida.js,TabelaPartidas.js, LinhaPartida.js, VisualizarPartida.js, ListagemPartida.js
-* FormTime.js, TabelaTimes.js, LinhaTime.js, VisualizarTime.js, ListagemTime.js
-
-
-3. Incorporar as classes Linha*.js e Tabela*.js nas classes Listagem*.js.
-
-4. Definir uma super classe que será uma interface para as classes Slices.
+* components/
+* reducer-factory.js
+* store.js
+* utils.js
 
 
 Motivações:
 1. Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
 2. Adequar e padronizar a localização dos arquivos;
-3. A classe Listagem contém a Tabela, que contém uma coleção de Linhas, toda a listagem de elementos deve ser feita em uma só classe para facilitar a manutenção e evolução do sistema.
 4. Padronizar os métodos que as classes Slices possuirão de forma a manter a semelhança entre as funcionalidades que elas possuem e prevenir a repetição de código desnecessária.
 
 
