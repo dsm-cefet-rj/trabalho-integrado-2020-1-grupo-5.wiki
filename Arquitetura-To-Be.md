@@ -26,8 +26,9 @@ A estrutura adotada é adequada para um projeto do tipo _Single Page Application
 * utils.js
 
 
-Motivações:
-1. Facilitar a localização dos códigos em correspondência com as suas responsabilidades;
+**Motivações:**
+1. Promover a divisão de responsabilidades de forma a não sobrecarregar os componentes da aplicação;
+2. Facilitar a localização dos códigos em correspondência com as suas responsabilidades a partir da divisão dos módulos de acordo com suas responsabilidades;
 2. Adequar e padronizar a localização dos arquivos;
 4. Padronizar os métodos que as classes Slices possuirão de forma a manter a semelhança entre as funcionalidades que elas possuem e prevenir a repetição de código desnecessária.
 
