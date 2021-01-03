@@ -1,7 +1,11 @@
-## Sugestões de arquitetura:
+## Sugestões de arquitetura
 
 * Criar fábrica de reducers, usando o Strategy pattern, evitando, assim, a repetição desnecessária de código. Com isso, para criar os múltiplos reducers para lidar com os diferentes _state slices_, pode ser criada uma fábrica de reducers usando um mapa de strategies.
+* Concentrar as rotas em um único arquivo e separar as responsabilidades de controle em um módulo controllers separado.
+* Criar um módulo middleware para validações e para servir de fallback para possíveis erros nas requisições.
 
+
+***
 
 1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
 
