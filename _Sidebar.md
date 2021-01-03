@@ -36,7 +36,7 @@
 
 **Performance**
 
-*[Performance Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Performance-Lighthouse)
+* [Performance Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Performance-Lighthouse)
 
 [comment]: # ( [Especificações dos Testes de Aceitação] )
 [comment]: # (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Especificações-dos-Testes-de-Aceitação)
