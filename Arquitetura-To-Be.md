@@ -1,6 +1,6 @@
 ## Sugestões de arquitetura:
 
-* Criar fábrica de reducers, usando o Strategy pattern, evitando, assim, a repetição desnecessária de código.
+* Criar fábrica de reducers, usando o Strategy pattern, evitando, assim, a repetição desnecessária de código. Com isso, para criar os múltiplos reducers para lidar com os diferentes _state slices_, pode ser criada uma fábrica de reducers usando um mapa de strategies.
 
 
 1. Implementar um MVC respeitando as divisões de classes por suas responsabilidades.
