@@ -28,6 +28,7 @@
 * [Arquitetura As-Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Arquitetura-As-Is)
 * [Arquitetura To-Be](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Arquitetura-To-Be)
 * [Táticas Arquiteturais](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/T%C3%A1ticas-arquiteturais)
+* [Relatório de Implementação das Sugestões de Arquitetura](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-5/wiki/Relat%C3%B3rio-de-Implementa%C3%A7%C3%A3o-das-Sugest%C3%B5es-de-Arquitetura)
 
 **Requisitos Não-funcionais**
 
